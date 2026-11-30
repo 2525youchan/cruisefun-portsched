@@ -2,7 +2,7 @@
 
 入口: https://www.oppa.or.jp/calender.html の「大阪港クルーズ客船入港予定表（…）」PDF リンク
 PDF（pdftotext -raw）は 1 行 1 隻:
-  No 船名[★] 総トン数 t 船籍 入港場所 MM/DD(曜) HH:MM MM/DD(曜) HH:MM 前港 次港 [歓迎イベント]
+  No 船名[★] 総トン数 [t] 船籍 入港場所 MM/DD(曜) HH:MM MM/DD(曜) HH:MM 前港 次港 [歓迎イベント]
 同じ PDF の「入港実績」（その年の過去分）も読む。
 """
 import re
@@ -13,7 +13,7 @@ import common
 PORT = '大阪港'
 PAGE = 'https://www.oppa.or.jp/calender.html'
 DT = r'(\d{1,2})/(\d{1,2})\s*[（(]\s*\S\s*[)）]\s*(\d{1,2}:\d{2})'
-LINE = re.compile(r'^(\d{1,3})\s+(.+?)\s+([\d,]+)\s*t\s+(\S+)\s+(\S+)\s+' + DT + r'\s+' + DT + r'\s+(\S+)\s+(\S+)(?:\s+(.*))?$')
+LINE = re.compile(r'^(\d{1,3})\s+(.+?)\s+([\d,]+)\s*t?\s+(\S+)\s+(\S+)\s+' + DT + r'\s+' + DT + r'\s+(\S+)\s+(\S+)(?:\s+(.*))?$')
 
 
 def _pdf_links(ctx):
@@ -53,15 +53,23 @@ def _parse(text, url):
     i = 0
     while i < len(lines):
         l = lines[i]
-        if '入港実績' in l:
+        # 予定の表は「※直近の3か月先までの入港予定を公開…」で終わる。2026-11-25 の版から見出し「入港実績」は
+        # 実績の最初のページの表のあとに出るので、この注意書きでも実績に切り替える
+        if '入港実績' in l or ('直近' in l and '公開' in l):
             section, prev_mon, y = 'past', None, year
         mm = LINE.match(l)
         if not mm and re.match(r'^\d{1,3}\s+\S', l) and i + 1 < len(lines):
-            j = l + ' ' + lines[i + 1]   # 長い船名などで行が分かれた場合
-            mm = LINE.match(j)
-            if mm:
-                l = j
-                i += 1
+            # 長い船名・「マーシャル／諸島」・「中央突堤北岸／壁」などで行が分かれた場合（3行先まで）
+            for k in (1, 2, 3):
+                parts = lines[i + 1:i + 1 + k]
+                if len(parts) < k:
+                    break
+                cands = [l + ' ' + ' '.join(parts), l + ' ' + ''.join(parts[:-1]) + ' ' + parts[-1], l + ''.join(parts)]
+                mm = next((LINE.match(j) for j in cands if LINE.match(j)), None)
+                if mm:
+                    l = mm.group(0)
+                    i += k
+                    break
         i += 1
         if not mm:
             continue
