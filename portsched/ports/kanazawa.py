@@ -107,6 +107,18 @@ def fetch(ctx):
         rows.append(common.row(date=date, end=end, port=PORT, ship=ship, **{'in': tin, 'out': tout}, berth=berth,
                                prev=prev, next=nxt, status=status, note=' / '.join(notes), source=URL,
                                raw=' | '.join(x for x in (ship, date, route_in, route_out, berth) if x)))
+    if not rows:
+        # シーズンが終わって表がなく、「寄港はすべて終了」「来年の予定は確定次第掲載」と書いてあるとき（2026-11-16 の版）は、
+        # 予定の掲載がないだけなので警告にしない。表が出ているのに読めないとき・文がないときは、これまでどおり0行の警告
+        if not main.find_all('table') or main is soup:
+            found = []
+            for kw in ('寄港スケジュールは', '寄港はすべて終了'):
+                i = text.find(kw)
+                j = text.find('。', i)
+                if i >= 0 and j > i and (kw != '寄港スケジュールは' or '確定次第' in text[i:j]):
+                    found.append(text[text.rfind(' ', 0, i) + 1:j + 1])   # 文の始まり＝その前の区切り（空白）から
+            if found:
+                ctx.no_schedule = re.sub(r'\s+', ' ', found[0]).strip()[:150]
     seen, out = set(), []
     for r in rows:
         k = (r['date'], r['ship'], r['in'])

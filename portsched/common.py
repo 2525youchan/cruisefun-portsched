@@ -33,6 +33,8 @@ class Ctx:
         self.dir = os.path.join(outdir, 'raw', port_key)
         os.makedirs(self.dir, exist_ok=True)
         self.log = []
+        # 公式のページに「今は予定の掲載がない」とはっきり書いてあるとき、その文（0行でも警告にしない）
+        self.no_schedule = ''
 
     def get(self, url, binary=False, **kw):
         h = kw.pop('headers', {})

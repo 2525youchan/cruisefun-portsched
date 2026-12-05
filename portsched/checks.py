@@ -226,6 +226,8 @@ def count_check(report, rows, today, state, thresholds=THRESHOLDS):
                 warns.append({'src': k, 'kind': 'parse_ng', 'msg': f'ページは取得できたが読み取りに失敗（表・ページの形が変わった可能性）：{err[:120]}' + lastdesc})
             continue
         n_all, n_up = v.get('rows', 0), up.get(k, 0)
+        if n_all == 0 and v.get('no_schedule'):
+            continue   # 公式に「今は予定の掲載がない」と書いてある（quiet_sources で報告に1行だけ出す）。記録は前のまま
         if n_all == 0:
             fetched = [f for f in v.get('fetch', []) if f.get('bytes', 0) > 0]
             why = 'ページは取得できたが0行（表・ページの形が変わった可能性）' if fetched else '0行（取得したページがない）'
@@ -250,6 +252,11 @@ def save_state(new, path=STATE):
     with open(path, 'w', encoding='utf-8') as f:
         json.dump(dict(sorted(new.items())), f, ensure_ascii=False, indent=1)
         f.write('\n')
+
+
+def quiet_sources(report):
+    """0行だが、公式に「今は予定の掲載がない」と書いてある取得元 → [(取得元, その文)]（警告にしない）"""
+    return [(k, v['no_schedule']) for k, v in report.items() if v.get('ok') and not v.get('rows') and v.get('no_schedule')]
 
 
 def count_md(warns, firsts):

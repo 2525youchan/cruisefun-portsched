@@ -37,6 +37,8 @@ def main():
             ds = sorted(r['date'] for r in got if r['date'])
             report[k] = {'ok': True, 'rows': len(got), 'from': ds[0] if ds else '', 'to': ds[-1] if ds else '',
                          'ports': sorted({r['port'] for r in got}), 'fetch': ctx.log}
+            if not got and ctx.no_schedule:
+                report[k]['no_schedule'] = ctx.no_schedule
         except Exception as e:
             report[k] = {'ok': False, 'error': repr(e), 'trace': traceback.format_exc()[-1500:], 'fetch': ctx.log}
         report[k]['sec'] = round((datetime.datetime.now() - t0).total_seconds(), 1)

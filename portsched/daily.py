@@ -305,7 +305,7 @@ def main():
     common.save_json(os.path.join(work, 'import.json'), {'imported': stamp, 'months': [], 'rows': imp})
 
     ng = {k: v.get('error', '') for k, v in report.items() if not v['ok']}
-    zero = [k for k, v in report.items() if v['ok'] and not v.get('rows')]
+    zero = [k for k, v in report.items() if v['ok'] and not v.get('rows') and not v.get('no_schedule')]
     try:
         upc = checks.upcoming(rows, today)
     except Exception:
@@ -335,6 +335,12 @@ def main():
         L += ['## 点検の一部ができなかった（ほかの処理は続けました）', ''] + [f'- {e}' for e in check_err] + ['']
     if count_ok:
         L += checks.count_md(cwarn, cfirst)
+        try:
+            quiet = checks.quiet_sources(report)
+        except Exception:
+            quiet = []
+        if quiet:
+            L += [f'- 公式に今の予定の掲載がない（警告にしない）：{k}「{msg}」' for k, msg in quiet] + ['']
         if page_err:
             L += ['## 取得できなかったもの'] + [f'- サイト {e[:120]}' for e in page_err] + ['']
     elif ng or zero or page_err:

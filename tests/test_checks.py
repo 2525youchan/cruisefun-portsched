@@ -138,6 +138,15 @@ def test_counts():
     check('count: 失敗・0行のときは記録を変えない', new['e'] == state['e'] and new['f'] == state['f'] and new['g'] == state['g'])
     check('count: 成功したときは記録を更新', new['a'] == {'date': '2026-10-18', 'rows': 30, 'upcoming': 26})
     check('count: 元の state は書き換えない', state['a']['upcoming'] == 40)
+    # 公式に「今は予定の掲載がない」と書いてある0行（金沢港のシーズン外）→ 警告にしない・記録も変えない
+    rep2 = {'k': {'ok': True, 'rows': 0, 'fetch': [{'url': 'u', 'status': 200, 'bytes': 5000}], 'no_schedule': '今シーズンのクルーズ船寄港はすべて終了いたしました。'},
+            'z': {'ok': True, 'rows': 0, 'fetch': [{'url': 'u', 'status': 200, 'bytes': 5000}]}}
+    st2 = {'k': {'date': '2026-10-17', 'rows': 61, 'upcoming': 0}}
+    w2, n2, _ = checks.count_check(rep2, [], TODAY, st2, th)
+    W2 = {w['src']: w['kind'] for w in w2}
+    check('count: 予定の掲載がないと書いてある0行 → 警告にしない', 'k' not in W2 and n2['k'] == st2['k'], w2)
+    check('count: その文がない0行 → これまでどおり zero', W2.get('z') == 'zero')
+    check('count: quiet_sources に出る', checks.quiet_sources(rep2) == [('k', rep2['k']['no_schedule'])])
     md = '\n'.join(checks.count_md(warns, firsts))
     check('count: 見出し「取得件数の急な変化・失敗」と「消していません」', '取得件数の急な変化・失敗' in md and '消していません' in md)
     tmp = tempfile.mkdtemp()
