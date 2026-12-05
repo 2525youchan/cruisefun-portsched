@@ -11,7 +11,7 @@ from bs4 import BeautifulSoup
 PORT = '別府港'
 URL = 'https://www.pref.oita.jp/site/beppu17003/{y}cruising.html'
 LANDING = URL.format(y=2026)
-LINE = re.compile(r'^(\d{1,2})月(\d{1,2})日\s*\([^)]*\)\s*(.+?)\s*(?:【.*】)?\s*$')
+LINE = re.compile(r'^(\d{1,2})(?:月|/)(\d{1,2})日?\s*\([^)]*\)\s*(.+?)\s*(?:【.*】)?\s*$')   # 「10月04日 (日曜日)」・「12/19 (土)」（2026-12-01 の版から）
 
 
 def _parse(html, url, year):
@@ -22,6 +22,8 @@ def _parse(html, url, year):
     mb = re.search(r'別府港\s*(第\S+?ふ頭)', text)
     if mb:
         berth = mb.group(1)
+    # 「2026年度スケジュール」のときは年度の表（1〜3月は翌年）（2026-12-01 の版から）
+    fiscal = re.search(r'%d年度' % year, text) is not None
     out = []
     for line in text.splitlines():
         m = LINE.match(line.strip())
@@ -29,7 +31,8 @@ def _parse(html, url, year):
             continue
         mo, da, ship = m.groups()
         status = 'cancelled' if re.search(r'中止|キャンセル|取消|抜港', line) else 'scheduled'
-        out.append(common.row(date=common.ymd(year, mo, da), port=PORT, ship=ship.strip(), berth=berth,
+        yy = year + 1 if fiscal and int(mo) <= 3 else year
+        out.append(common.row(date=common.ymd(yy, mo, da), port=PORT, ship=ship.strip(), berth=berth,
                               status=status, note='入出港時刻の記載なし', source=url, raw=line.strip()))
     return out
 
