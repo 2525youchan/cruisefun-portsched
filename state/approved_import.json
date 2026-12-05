@@ -1,5 +1,5 @@
 {
- "imported": "2026-12-05 23:43",
+ "imported": "2026-12-05 23:55",
  "months": [],
  "rows": [
   {
@@ -2470,19 +2470,6 @@
    "source_title": "那覇港管理組合「クルーズ船寄港予定」",
    "source_url": "https://nahaport.jp/users/kyakusen/",
    "checked": "2026-12-05",
-   "src_updated": ""
-  },
-  {
-   "date": "2027-02-03",
-   "end": "2027-02-03",
-   "port": "宮古島・平良港",
-   "ship": "スター・ナビゲーター",
-   "in": "15:00",
-   "out": "22:00",
-   "berth": "平良岸壁",
-   "source_title": "宮古島市「クルーズ船寄港予定」",
-   "source_url": "https://www.city.miyakojima.lg.jp/soshiki/shityo/kensetsu/kouwan/oshirase/2024-0222-0902-121.html",
-   "checked": "2026-11-11",
    "src_updated": ""
   },
   {
