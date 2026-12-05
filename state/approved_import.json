@@ -1,5 +1,5 @@
 {
- "imported": "2026-12-05 23:29",
+ "imported": "2026-12-05 23:43",
  "months": [],
  "rows": [
   {
@@ -495,19 +495,6 @@
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-05",
    "src_updated": "2026-11-10"
-  },
-  {
-   "date": "2026-12-12",
-   "end": "2026-12-12",
-   "port": "境港",
-   "ship": "三井オーシャンフジ",
-   "in": "09:30",
-   "out": "18:00",
-   "berth": "",
-   "source_title": "境夢みなとターミナル「客船寄港予定」",
-   "source_url": "https://www.sakai-tottori.jp/archives/xo_event_cat/pcs",
-   "checked": "2026-11-11",
-   "src_updated": "2026-11-01"
   },
   {
    "date": "2026-12-12",
