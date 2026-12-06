@@ -1,0 +1,926 @@
+{
+ "yokohama": {
+  "ok": true,
+  "rows": 192,
+  "from": "2026-01-04",
+  "to": "2026-12-26",
+  "ports": [
+   "横浜港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/2026.html",
+    "status": 200,
+    "bytes": 111229,
+    "sha256": "1ed504a3f9a7979727ebb16fe86608fd6a7be1d7b9deb6828afaaecaeaa2fde8",
+    "saved": "93da64cabf_2026.html",
+    "at": "2026-12-06T10:50:19"
+   }
+  ],
+  "sec": 1.5,
+  "src_updated": "2026-11-30",
+  "src_updated_where": "ページの最終更新日"
+ },
+ "tokyo": {
+  "ok": true,
+  "rows": 385,
+  "from": "2023-02-09",
+  "to": "2027-03-16",
+  "ports": [
+   "二見港",
+   "八丈島",
+   "八重根漁港",
+   "大久保漁港",
+   "岡田/日の出浜",
+   "岡田港",
+   "東京港",
+   "神湊港",
+   "神湊漁港",
+   "阿古漁港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.kouwan.metro.tokyo.lg.jp/kanko/cruise",
+    "status": 200,
+    "bytes": 520022,
+    "sha256": "df1b7bbee5a7bef6a3d0433f97e4474e8c2eca5e98eac3e1f82a3c9c7ba750ff",
+    "saved": "770447b37f_cruise",
+    "at": "2026-12-06T10:50:20"
+   },
+   {
+    "url": "https://wabi-japan-east-api.analysis.windows.net/public/reports/d715d5a6-c629-4e37-ba97-2ced1fcf68a6/modelsAndExploration?preferReadOnlySession=true",
+    "status": 200,
+    "bytes": 567166,
+    "sha256": "67c1d7f4fe99adfbb224b6973808417a8ebae6a192d1af6b81f06f856c77d3b4",
+    "saved": "b758b26220_modelsAndExploration_preferReadOnlySession_true",
+    "at": "2026-12-06T10:50:21"
+   },
+   {
+    "url": "https://wabi-japan-east-api.analysis.windows.net/public/reports/querydata?synchronous=true",
+    "method": "POST",
+    "status": 200,
+    "bytes": 38615,
+    "sha256": "5e1fe856d1f33998b18674e30d1fd60bcc989bbdadff7bed55d05bb9f89c59f8",
+    "saved": "8687e3a1ef_querydata.json",
+    "at": "2026-12-06T10:50:22"
+   }
+  ],
+  "sec": 2.3,
+  "src_updated": "",
+  "src_updated_where": ""
+ },
+ "shimizu": {
+  "ok": true,
+  "rows": 96,
+  "from": "2026-04-02",
+  "to": "2027-02-28",
+  "ports": [
+   "清水港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.shimizu-port.jp/shipinfo_R08.html",
+    "status": 200,
+    "bytes": 42002,
+    "sha256": "d5e1c6c919be831d0fab618616f9a857aa6b90bd48e62ffff858b4e228539a4a",
+    "saved": "441cccc2ea_shipinfo_R08.html",
+    "at": "2026-12-06T10:50:23"
+   },
+   {
+    "url": "https://www.shimizu-port.jp/attach.php/73686970696e666f5f523038/save/0/0/%E3%80%90261127%E7%8F%BE%E5%9C%A8%E3%80%91HP%E7%94%A8R8%E5%B9%B4%E5%BA%A6%E5%AF%84%E6%B8%AF%E4%BA%88%E5%AE%9A12-2%E6%9C%88.pdf",
+    "status": 200,
+    "bytes": 181715,
+    "sha256": "9c7f619e00d88790cb6ad14ef8ced991ad5551bbad294f1d5457b14b9855f095",
+    "saved": "21602b0a15__E3_80_90261127_E7_8F_BE_E5_9C_A8_E3_80_91HP_E7_94_A8R8_E5_B",
+    "at": "2026-12-06T10:50:23"
+   }
+  ],
+  "sec": 1.4,
+  "src_updated": "2026-11-27",
+  "src_updated_where": "PDF「…現在」"
+ },
+ "osaka": {
+  "ok": true,
+  "rows": 89,
+  "from": "2026-02-13",
+  "to": "2027-02-27",
+  "ports": [
+   "大阪港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.oppa.or.jp/calender.html",
+    "status": 200,
+    "bytes": 67138,
+    "sha256": "04f9ff5488a637ff6244319376168b7a235c8604ad9d8d94fc4b846e620c5371",
+    "saved": "704830abd9_calender.html",
+    "at": "2026-12-06T10:50:25"
+   },
+   {
+    "url": "https://www.oppa.or.jp/wp-content/uploads/2026/12/2026cruise1204.pdf",
+    "status": 200,
+    "bytes": 543101,
+    "sha256": "2ec0a3e3eb47b73fe37ed0963b1f7a099a75d6fabc03ae3410c2f146d3eac4e3",
+    "saved": "6c047dbf04_2026cruise1204.pdf",
+    "at": "2026-12-06T10:50:26"
+   }
+  ],
+  "sec": 2.6,
+  "src_updated": "",
+  "src_updated_where": ""
+ },
+ "kobe": {
+  "ok": false,
+  "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='www.kobe-meriken.or.jp', port=443): Max retries exceeded with url: /terminal/eta/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kobe-meriken.or.jp', port=443) at 0x2484434d310>, 'Connection to www.kobe-meriken.or.jp timed out. (connect timeout=60)'))\"))",
+  "trace": "n main\n    got = mod.fetch(ctx)\n  File \"D:\\a\\cruisefun-portsched\\cruisefun-portsched\\portsched\\ports\\kobe.py\", line 26, in fetch\n    html = ctx.get(URL, binary=True)\n  File \"D:\\a\\cruisefun-portsched\\cruisefun-portsched\\portsched\\common.py\", line 42, in get\n    r = requests.get(url, headers=h, timeout=60, **kw)\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\Lib\\site-packages\\requests\\api.py\", line 87, in get\n    return request(\"get\", url, params=params, **kwargs)\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\Lib\\site-packages\\requests\\api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\Lib\\site-packages\\requests\\sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\Lib\\site-packages\\requests\\sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\Lib\\site-packages\\requests\\adapters.py\", line 717, in send\n    raise ConnectTimeout(e, request=request)\nrequests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.kobe-meriken.or.jp', port=443): Max retries exceeded with url: /terminal/eta/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kobe-meriken.or.jp', port=443) at 0x2484434d310>, 'Connection to www.kobe-meriken.or.jp timed out. (connect timeout=60)'))\n",
+  "fetch": [],
+  "sec": 21.2,
+  "src_updated": "",
+  "src_updated_where": ""
+ },
+ "kanazawa": {
+  "ok": true,
+  "rows": 0,
+  "from": "",
+  "to": "",
+  "ports": [],
+  "fetch": [
+   {
+    "url": "https://www.k-port.jp/cruise/",
+    "status": 200,
+    "bytes": 11579,
+    "sha256": "535b200bce30da70200ff2d2408cd4321aabfe4d80f99535648131abe66b3744",
+    "saved": "97a1df195b_index",
+    "at": "2026-12-06T10:50:48"
+   }
+  ],
+  "no_schedule": "2027年のクルーズ船の寄港スケジュールは、詳細が確定次第、当協会のホームページに掲載する予定です。",
+  "sec": 0.6,
+  "src_updated": "",
+  "src_updated_where": ""
+ },
+ "sakaiminato": {
+  "ok": true,
+  "rows": 3,
+  "from": "2026-12-02",
+  "to": "2026-12-12",
+  "ports": [
+   "境港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.sakai-tottori.jp/archives/xo_event_cat/pcs",
+    "status": 200,
+    "bytes": 56439,
+    "sha256": "ac3ee607d7d969367802d809eb5ee868e85417fc4057b7e1fd5d9d7894e4e670",
+    "saved": "35f6e82cea_pcs",
+    "at": "2026-12-06T10:50:49"
+   },
+   {
+    "url": "https://www.sakai-tottori.jp/wp-content/uploads/2026/12/121e009374c77661689dcffc843f7688-1.pdf",
+    "status": 200,
+    "bytes": 50873,
+    "sha256": "8de14a9d8ee8bf5e8e1d56806dc87bc8fd68d0e6cfc57edaffa72abf08dc78e1",
+    "saved": "a542368a83_121e009374c77661689dcffc843f7688-1.pdf",
+    "at": "2026-12-06T10:50:50"
+   }
+  ],
+  "sec": 1.6,
+  "src_updated": "2026-12-01",
+  "src_updated_where": "PDFの更新日"
+ },
+ "niigata": {
+  "ok": true,
+  "rows": 28,
+  "from": "2026-04-02",
+  "to": "2027-03-24",
+  "ports": [
+   "両津港",
+   "小木港",
+   "新潟港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.pref.niigata.lg.jp/site/kowanshinko/",
+    "status": 200,
+    "bytes": 36938,
+    "sha256": "7b9d8898a210b530ad7ebac298de6f45ae1a693c19b872cbcfb49db1f5695fb7",
+    "saved": "794b9577c0_index",
+    "at": "2026-12-06T10:50:50"
+   },
+   {
+    "url": "https://www.pref.niigata.lg.jp/uploaded/life/863513_2814175_misc.pdf",
+    "status": 200,
+    "bytes": 351391,
+    "sha256": "c985481c7484e54f1e14e3917ee7a930fb03a418b8d167fbd298c36696799251",
+    "saved": "9490340302_863513_2814175_misc.pdf",
+    "at": "2026-12-06T10:50:51"
+   }
+  ],
+  "sec": 1.7,
+  "src_updated": "2026-10-27",
+  "src_updated_where": "PDF「…現在」"
+ },
+ "nagasaki": {
+  "ok": false,
+  "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='nagasaki-port.jp', port=443): Max retries exceeded with url: /nagasaki_cruiseschedule/R08_cruiseschedule.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='nagasaki-port.jp', port=443) at 0x2484434cb90>, 'Connection to nagasaki-port.jp timed out. (connect timeout=60)'))\"))",
+  "trace": "t(url, raw=True)\n  File \"D:\\a\\cruisefun-portsched\\cruisefun-portsched\\portsched\\common.py\", line 56, in pdf_text\n    body = self.get(url, binary=True)\n  File \"D:\\a\\cruisefun-portsched\\cruisefun-portsched\\portsched\\common.py\", line 42, in get\n    r = requests.get(url, headers=h, timeout=60, **kw)\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\Lib\\site-packages\\requests\\api.py\", line 87, in get\n    return request(\"get\", url, params=params, **kwargs)\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\Lib\\site-packages\\requests\\api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\Lib\\site-packages\\requests\\sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\Lib\\site-packages\\requests\\sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\Lib\\site-packages\\requests\\adapters.py\", line 717, in send\n    raise ConnectTimeout(e, request=request)\nrequests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='nagasaki-port.jp', port=443): Max retries exceeded with url: /nagasaki_cruiseschedule/R08_cruiseschedule.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='nagasaki-port.jp', port=443) at 0x2484434cb90>, 'Connection to nagasaki-port.jp timed out. (connect timeout=60)'))\n",
+  "fetch": [],
+  "sec": 42.4,
+  "src_updated": "",
+  "src_updated_where": ""
+ },
+ "hakata": {
+  "ok": true,
+  "rows": 13,
+  "from": "2026-12-02",
+  "to": "2027-01-31",
+  "ports": [
+   "博多港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.city.fukuoka.lg.jp/kowan/k-kikaku/hakata-port/cruise1.html",
+    "status": 200,
+    "bytes": 37869,
+    "sha256": "e18134ae67375cdc49e115b70660e49ebfee87d480013a6bd7796a8de4ec1cb5",
+    "saved": "0b48f15639_cruise1.html",
+    "at": "2026-12-06T10:51:35"
+   },
+   {
+    "url": "https://www.city.fukuoka.lg.jp/kowan/k-kikaku/hakata-port/documents/R8yotei1201.pdf",
+    "status": 200,
+    "bytes": 188333,
+    "sha256": "35115f98a2c153b6d9574b4e8fcba234f3a3d00d859b19db4ed7c18127873d39",
+    "saved": "d630cceaed_R8yotei1201.pdf",
+    "at": "2026-12-06T10:51:36"
+   }
+  ],
+  "sec": 2.5,
+  "src_updated": "2026-12-01",
+  "src_updated_where": "PDF「…現在」"
+ },
+ "kagoshima": {
+  "ok": true,
+  "rows": 128,
+  "from": "2026-01-06",
+  "to": "2027-01-25",
+  "ports": [
+   "鹿児島港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.pref.kagoshima.jp/ah09/infra/port/minato/cruising/kagoshimakour8yotei.html",
+    "status": 200,
+    "bytes": 20687,
+    "sha256": "ce11d37e542f4eb915bacd27421386d53c900640477224cbcdfb8e2cb25235fc",
+    "saved": "52e72f0ae0_kagoshimakour8yotei.html",
+    "at": "2026-12-06T10:51:37"
+   },
+   {
+    "url": "https://www.pref.kagoshima.jp/ah09/infra/port/minato/cruising/kagoshimakour9yotei.html",
+    "status": 200,
+    "bytes": 20315,
+    "sha256": "bb9792aabf1cf9421e902dec6b0fdacf98a8fa0c309bea9c677f1840ed75157c",
+    "saved": "5157f64c93_kagoshimakour9yotei.html",
+    "at": "2026-12-06T10:51:37"
+   },
+   {
+    "url": "https://www.pref.kagoshima.jp/ah09/infra/port/minato/cruising/documents/124404_20261105193339-1.pdf",
+    "status": 200,
+    "bytes": 79557,
+    "sha256": "1e5cccde18d6c2d4194a1b2caeecdeb3bc8c2e5c74bdc09b9665eee9dc8e345e",
+    "saved": "6c75c91b42_124404_20261105193339-1.pdf",
+    "at": "2026-12-06T10:51:38"
+   },
+   {
+    "url": "https://www.pref.kagoshima.jp/ah09/infra/port/minato/cruising/documents/131580_20261105194541-1.pdf",
+    "status": 200,
+    "bytes": 48201,
+    "sha256": "608758c91143fa1b9b7166725f53d1d28a1658f4fcf30d9ebe73c2b0321a7a5a",
+    "saved": "7a88ce5231_131580_20261105194541-1.pdf",
+    "at": "2026-12-06T10:51:39"
+   }
+  ],
+  "sec": 2.4,
+  "src_updated": "2026-11-06",
+  "src_updated_where": "PDF「…現在」"
+ },
+ "hiroshima": {
+  "ok": true,
+  "rows": 111,
+  "from": "2026-04-02",
+  "to": "2027-03-31",
+  "ports": [
+   "広島港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.pref.hiroshima.lg.jp/soshiki/221/cruise-joho.html",
+    "status": 200,
+    "bytes": 22229,
+    "sha256": "df1f581f64a4b845b52be1d72e6f884d476501332d9f7c3c2a7d536c4115b073",
+    "saved": "1682a7ad34_cruise-joho.html",
+    "at": "2026-12-06T10:51:39"
+   },
+   {
+    "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/690145.pdf",
+    "status": 200,
+    "bytes": 82009,
+    "sha256": "bcac48085a5013c0bdace38bfd1b9dcecee7d34ced14cd2b8b98cc2a8e32cd8f",
+    "saved": "fcc41c81a3_690145.pdf",
+    "at": "2026-12-06T10:51:40"
+   },
+   {
+    "url": "https://www.pref.hiroshima.lg.jp/soshiki/221/cruise-joho.html",
+    "status": 200,
+    "bytes": 22231,
+    "sha256": "14897d862cbf5e93df78a51fbb9b3b6ed80113b465855147ed3dd486bb60ef0b",
+    "saved": "1682a7ad34_cruise-joho.html",
+    "at": "2026-12-06T10:51:40"
+   }
+  ],
+  "sec": 1.0,
+  "src_updated": "2026-11-25",
+  "src_updated_where": "PDFの2行目の日付"
+ },
+ "kochi": {
+  "ok": true,
+  "rows": 32,
+  "from": "2026-12-02",
+  "to": "2027-03-31",
+  "ports": [
+   "宿毛湾港",
+   "高知新港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.pref.kochi.lg.jp/doc/kochi_cruise/",
+    "status": 200,
+    "bytes": 39049,
+    "sha256": "9036715c2bcdecf4c8c03c6a38283398094d07d406968fcb58640e6bbaa5c544",
+    "saved": "dc8f6b6cb9_index",
+    "at": "2026-12-06T10:51:41"
+   }
+  ],
+  "sec": 1.1,
+  "src_updated": "2026-12-01",
+  "src_updated_where": "ページ「…時点」"
+ },
+ "sasebo": {
+  "ok": true,
+  "rows": 82,
+  "from": "2026-01-01",
+  "to": "2026-12-23",
+  "ports": [
+   "佐世保港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.nagasaki-tabinet.com/houjin/report/cruise-achievement/",
+    "status": 200,
+    "bytes": 52672,
+    "sha256": "49f1c714277c1a21bbe144c85591c453ea688a6f761952263453fe6a4a051cb8",
+    "saved": "e5c05b807e_index",
+    "at": "2026-12-06T10:51:42"
+   },
+   {
+    "url": "https://www.nagasaki-tabinet.com/downloads/media/179861",
+    "status": 200,
+    "bytes": 181863,
+    "sha256": "21e4c33209b0968e6edfcbb6a204884bfb2c54ed169994b1a728972b986a6651",
+    "saved": "fa209e8304_179861",
+    "at": "2026-12-06T10:51:43"
+   }
+  ],
+  "sec": 1.9,
+  "src_updated": "2026-11-25",
+  "src_updated_where": "PDF「…更新」"
+ },
+ "matsuyama": {
+  "ok": true,
+  "rows": 42,
+  "from": "2026-01-24",
+  "to": "2027-03-13",
+  "ports": [
+   "宇和島港",
+   "松山港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.pref.ehime.jp/page/1074.html",
+    "status": 200,
+    "bytes": 63009,
+    "sha256": "b9bf127e5e1100b5472094004c3448b25aaab46005f6d5f741464212be82a5b6",
+    "saved": "bd5479c2a6_1074.html",
+    "at": "2026-12-06T10:51:44"
+   }
+  ],
+  "sec": 1.3,
+  "src_updated": "2026-11-01",
+  "src_updated_where": "表の「…現在」"
+ },
+ "hososhima": {
+  "ok": true,
+  "rows": 27,
+  "from": "2025-01-07",
+  "to": "2026-11-16",
+  "ports": [
+   "細島港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.pref.miyazaki.lg.jp/kowan/kurashi/shakaikiban/m-port/cruise/20251212151322.html",
+    "status": 200,
+    "bytes": 27602,
+    "sha256": "17d23fd6b8ef4638c7196f9d4716abadebbd4c6611b6ac17bb783e7bcba9edbd",
+    "saved": "5356e43441_20251212151322.html",
+    "at": "2026-12-06T10:51:45"
+   },
+   {
+    "url": "https://www.pref.miyazaki.lg.jp/documents/105068/105068_20261109174605-1.pdf",
+    "status": 200,
+    "bytes": 39319,
+    "sha256": "cfc8c396bc36ce4f6162a54ed1111eafab4e2c19e1556c7279425058b675f84e",
+    "saved": "4b8edefbcb_105068_20261109174605-1.pdf",
+    "at": "2026-12-06T10:51:45"
+   }
+  ],
+  "sec": 1.1,
+  "src_updated": "2026-11-13",
+  "src_updated_where": "ページの更新日（細島・宮崎・油津で共通。PDFは月までしか書いていない）"
+ },
+ "nacru": {
+  "ok": true,
+  "rows": 1032,
+  "from": "2026-01-01",
+  "to": "2028-12-31",
+  "ports": [
+   "平良港（宮古島）",
+   "石垣島",
+   "那覇港"
+  ],
+  "fetch": [
+   {
+    "url": "https://nacru.my.site.com/s/",
+    "status": 200,
+    "bytes": 17879,
+    "sha256": "6fcd156fad80e2d2773041d12504b1dbe351462e7681d287b3b5b0c2bcbc0e5b",
+    "saved": "de9099df08_index",
+    "at": "2026-12-06T10:51:46"
+   },
+   {
+    "url": "https://nacru.my.site.com/s/sfsites/aura?r=1&ListViewPickerDataProvider.getInitialListViews=1",
+    "method": "POST",
+    "params": {
+     "scope": "NHCR_ApplicationPublic__c",
+     "maxMruResults": 10,
+     "maxAllResults": 500
+    },
+    "status": 200,
+    "bytes": 4379,
+    "sha256": "c684d244b24eeb5c550bdbaac0bc5c0a2c3c64780e70b9aa34402018cde906f5",
+    "saved": "aura_01_ListViewPickerDataProvider_getInitialLis.json",
+    "at": "2026-12-06T10:51:46"
+   },
+   {
+    "url": "https://nacru.my.site.com/s/sfsites/aura?r=2&ListViewDataManager.getItems=1",
+    "method": "POST",
+    "params": {
+     "filterName": "View2",
+     "entityName": "NHCR_ApplicationPublic__c",
+     "pageSize": 500,
+     "layoutType": "LIST",
+     "sortBy": null,
+     "getCount": true,
+     "enableRowActions": false,
+     "offset": 0
+    },
+    "status": 200,
+    "bytes": 164801,
+    "sha256": "79fb9a99a340223ac824e4e90e9290cad722f823a2a1befb2a5125b92e3787b9",
+    "saved": "aura_02_View2.json",
+    "at": "2026-12-06T10:51:47"
+   },
+   {
+    "url": "https://nacru.my.site.com/s/sfsites/aura?r=3&ListViewDataManager.getItems=1",
+    "method": "POST",
+    "params": {
+     "filterName": "X20271",
+     "entityName": "NHCR_ApplicationPublic__c",
+     "pageSize": 500,
+     "layoutType": "LIST",
+     "sortBy": null,
+     "getCount": true,
+     "enableRowActions": false,
+     "offset": 0
+    },
+    "status": 200,
+    "bytes": 144439,
+    "sha256": "8e295ad5d664bd70d02e550c27fa79843447cc5cab4b25326914490cadfb3dc7",
+    "saved": "aura_03_X20271.json",
+    "at": "2026-12-06T10:51:48"
+   },
+   {
+    "url": "https://nacru.my.site.com/s/sfsites/aura?r=4&ListViewDataManager.getItems=1",
+    "method": "POST",
+    "params": {
+     "filterName": "X20282",
+     "entityName": "NHCR_ApplicationPublic__c",
+     "pageSize": 500,
+     "layoutType": "LIST",
+     "sortBy": null,
+     "getCount": true,
+     "enableRowActions": false,
+     "offset": 0
+    },
+    "status": 200,
+    "bytes": 200740,
+    "sha256": "4e07381c971cd68c7413c6a8b8ca1557681cf6274450dd2c6d67918636626a08",
+    "saved": "aura_04_X20282.json",
+    "at": "2026-12-06T10:51:48"
+   },
+   {
+    "url": "https://nacru.my.site.com/s/sfsites/aura?r=5&ListViewDataManager.getItems=1",
+    "method": "POST",
+    "params": {
+     "filterName": "X20261",
+     "entityName": "NHCR_ApplicationPublic__c",
+     "pageSize": 500,
+     "layoutType": "LIST",
+     "sortBy": null,
+     "getCount": true,
+     "enableRowActions": false,
+     "offset": 0
+    },
+    "status": 200,
+    "bytes": 263071,
+    "sha256": "ba31a5c16c1a91dd112c155d1ae022ebf94626dfd1745c3d3ccfb27672bb6857",
+    "saved": "aura_05_X20261.json",
+    "at": "2026-12-06T10:51:49"
+   },
+   {
+    "url": "https://nacru.my.site.com/s/sfsites/aura?r=6&ListViewDataManager.getItems=1",
+    "method": "POST",
+    "params": {
+     "filterName": "X2027",
+     "entityName": "NHCR_ApplicationPublic__c",
+     "pageSize": 500,
+     "layoutType": "LIST",
+     "sortBy": null,
+     "getCount": true,
+     "enableRowActions": false,
+     "offset": 0
+    },
+    "status": 200,
+    "bytes": 438894,
+    "sha256": "76aeba6c008723683cbb890eb7e7ad08d3fbcc93072fa7c40b1830c003043b92",
+    "saved": "aura_06_X2027.json",
+    "at": "2026-12-06T10:51:49"
+   },
+   {
+    "url": "https://nacru.my.site.com/s/sfsites/aura?r=7&ListViewDataManager.getItems=1",
+    "method": "POST",
+    "params": {
+     "filterName": "X2028",
+     "entityName": "NHCR_ApplicationPublic__c",
+     "pageSize": 500,
+     "layoutType": "LIST",
+     "sortBy": null,
+     "getCount": true,
+     "enableRowActions": false,
+     "offset": 0
+    },
+    "status": 200,
+    "bytes": 469799,
+    "sha256": "4c5e8acd69574695b5e5ca3f5bd48f3349e90adec8f53848bbedc047e647c2ff",
+    "saved": "aura_07_X2028.json",
+    "at": "2026-12-06T10:51:50"
+   },
+   {
+    "url": "https://nacru.my.site.com/s/sfsites/aura?r=8&ListViewDataManager.getItems=1",
+    "method": "POST",
+    "params": {
+     "filterName": "X2026",
+     "entityName": "NHCR_ApplicationPublic__c",
+     "pageSize": 500,
+     "layoutType": "LIST",
+     "sortBy": null,
+     "getCount": true,
+     "enableRowActions": false,
+     "offset": 0
+    },
+    "status": 200,
+    "bytes": 67292,
+    "sha256": "e5c478da4ec9634d89848dd6cf62d14894b0502ce9f259241ea6ca3e15df2b4d",
+    "saved": "aura_08_X2026.json",
+    "at": "2026-12-06T10:51:50"
+   },
+   {
+    "url": "https://nacru.my.site.com/s/sfsites/aura?r=9&ListViewDataManager.getItems=1",
+    "method": "POST",
+    "params": {
+     "filterName": "X20272",
+     "entityName": "NHCR_ApplicationPublic__c",
+     "pageSize": 500,
+     "layoutType": "LIST",
+     "sortBy": null,
+     "getCount": true,
+     "enableRowActions": false,
+     "offset": 0
+    },
+    "status": 200,
+    "bytes": 167488,
+    "sha256": "f0952200540795014e36eac7e77e2dfb92a841dd5eccb298e0b95262b2386cdf",
+    "saved": "aura_09_X20272.json",
+    "at": "2026-12-06T10:51:51"
+   },
+   {
+    "url": "https://nacru.my.site.com/s/sfsites/aura?r=10&ListViewDataManager.getItems=1",
+    "method": "POST",
+    "params": {
+     "filterName": "X20281",
+     "entityName": "NHCR_ApplicationPublic__c",
+     "pageSize": 500,
+     "layoutType": "LIST",
+     "sortBy": null,
+     "getCount": true,
+     "enableRowActions": false,
+     "offset": 0
+    },
+    "status": 200,
+    "bytes": 178683,
+    "sha256": "d82d10bea585590ef86aaa248c514d7d176a45a3c55783b0b3410e55d5b9d44e",
+    "saved": "aura_10_X20281.json",
+    "at": "2026-12-06T10:51:51"
+   }
+  ],
+  "sec": 6.3,
+  "src_updated": "",
+  "src_updated_where": ""
+ },
+ "hakodate": {
+  "ok": true,
+  "rows": 73,
+  "from": "2026-04-04",
+  "to": "2027-03-31",
+  "ports": [
+   "函館港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.city.hakodate.hokkaido.jp/soshiki/kouwan_dept/port-dev/",
+    "status": 200,
+    "bytes": 263222,
+    "sha256": "ed1a30877a5d15004d36c954de3abb0fed7da3c2913d53b55282a21c485ebbc3",
+    "saved": "822911dc83_index",
+    "at": "2026-12-06T10:51:53"
+   },
+   {
+    "url": "https://www.city.hakodate.hokkaido.jp/docs/2026030900040/",
+    "status": 200,
+    "bytes": 243586,
+    "sha256": "04706ba109740c3c4c2c41a4f385ebe9f19c7794edd5729125cb92b5a9c9b10b",
+    "saved": "212016cc36_index",
+    "at": "2026-12-06T10:51:53"
+   },
+   {
+    "url": "https://www.city.hakodate.hokkaido.jp/docs/2026030900040/file_contents/nyukouyotei.csv",
+    "status": 200,
+    "bytes": 10988,
+    "sha256": "296de23b9db4179ae249a219d28b4d88b3f2ce1d67d8597ac811535bcb708ae8",
+    "saved": "ebc1974132_nyukouyotei.csv",
+    "at": "2026-12-06T10:51:54"
+   }
+  ],
+  "sec": 2.4,
+  "src_updated": "2026-11-11",
+  "src_updated_where": "ページの更新日"
+ },
+ "aomori": {
+  "ok": true,
+  "rows": 48,
+  "from": "2026-03-23",
+  "to": "2026-11-13",
+  "ports": [
+   "八戸港",
+   "青森港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.pref.aomori.lg.jp/soshiki/kendo/kowan/2023-aomori-cruise.html",
+    "status": 200,
+    "bytes": 16605,
+    "sha256": "0d7ef375a6d747c020aed0013f5a70063c950a4dfc179368067abc882773b478",
+    "saved": "fbc6543533_2023-aomori-cruise.html",
+    "at": "2026-12-06T10:51:55"
+   },
+   {
+    "url": "https://www.pref.aomori.lg.jp/soshiki/kendo/kowan/files/261116_2026cruise.pdf",
+    "status": 200,
+    "bytes": 258700,
+    "sha256": "cc8e7d5df41c785ee89e4fbfda33d3f29955ed0b988316baf866406a595866d6",
+    "saved": "8db465fc38_261116_2026cruise.pdf",
+    "at": "2026-12-06T10:51:55"
+   }
+  ],
+  "sec": 1.8,
+  "src_updated": "2026-11-16",
+  "src_updated_where": "PDF「…時点」"
+ },
+ "akita": {
+  "ok": true,
+  "rows": 23,
+  "from": "2026-03-23",
+  "to": "2026-11-02",
+  "ports": [
+   "秋田港",
+   "船川港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.pref.akita.lg.jp/pages/genre/95116",
+    "status": 200,
+    "bytes": 230335,
+    "sha256": "ffd288932041da7e6ed643542d5534cc9a6ddf81246176aeb01a95b04b652984",
+    "saved": "3ab1bac30f_95116",
+    "at": "2026-12-06T10:51:57"
+   },
+   {
+    "url": "https://www.pref.akita.lg.jp/pages/archive/92938",
+    "status": 200,
+    "bytes": 250493,
+    "sha256": "a1023cf62078142d2e48d3ab7a674332a165071919e69c49d6c60e1b456bf10e",
+    "saved": "449d29ffd2_92938",
+    "at": "2026-12-06T10:51:58"
+   },
+   {
+    "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000092938_00/令和８年のクルーズ船寄港予定（令和８年１０月２０日現在）.pdf",
+    "status": 200,
+    "bytes": 113116,
+    "sha256": "ac65d6b8953da2ed6c8483e2485b0e1ec9006cd6123aa2c33ce421e3f8806603",
+    "saved": "4228c2ddd7_____________________________.pdf",
+    "at": "2026-12-06T10:51:58"
+   }
+  ],
+  "sec": 2.8,
+  "src_updated": "2026-10-20",
+  "src_updated_where": "ページの更新日"
+ },
+ "sakata": {
+  "ok": true,
+  "rows": 25,
+  "from": "2026-03-29",
+  "to": "2026-11-14",
+  "ports": [
+   "酒田港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.city.sakata.lg.jp/sangyo/kotsu/kouwan/shoko0320191023.html",
+    "status": 200,
+    "bytes": 33724,
+    "sha256": "dc95fc24594973743ebd886a9a43497527fd69aaf2f147b9c5c430bb705b9efb",
+    "saved": "82212034c2_shoko0320191023.html",
+    "at": "2026-12-06T10:51:59"
+   }
+  ],
+  "sec": 0.6,
+  "src_updated": "2026-11-05",
+  "src_updated_where": "ページの更新日"
+ },
+ "miyako": {
+  "ok": true,
+  "rows": 25,
+  "from": "2026-03-25",
+  "to": "2026-11-01",
+  "ports": [
+   "宮古港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.city.miyako.iwate.jp/gyosei/soshiki/kanko/1_1/",
+    "status": 200,
+    "bytes": 54503,
+    "sha256": "4b8d112ed96aa385165e16475667425891a43029c9e65ebf3008df9e022a1390",
+    "saved": "c3cafe8174_index",
+    "at": "2026-12-06T10:52:00"
+   },
+   {
+    "url": "https://www.city.miyako.iwate.jp/gyosei/soshiki/kanko/1_1/10296.html",
+    "status": 200,
+    "bytes": 75244,
+    "sha256": "ea5dcd2b88fb33fbd0f8ebaff8367a95b92c90d1c944122df6a6fd1efb5c9406",
+    "saved": "ac103de6a6_10296.html",
+    "at": "2026-12-06T10:52:01"
+   }
+  ],
+  "sec": 1.6,
+  "src_updated": "2026-10-27",
+  "src_updated_where": "ページの更新日"
+ },
+ "aburatsu": {
+  "ok": true,
+  "rows": 24,
+  "from": "2025-03-01",
+  "to": "2026-11-08",
+  "ports": [
+   "油津港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.pref.miyazaki.lg.jp/kowan/kurashi/shakaikiban/m-port/cruise/20251212151322.html",
+    "status": 200,
+    "bytes": 27602,
+    "sha256": "129bc6cbb2176d3a312d44e85b9c9dc607c9e9ed367e6784b1ac6e7a7dcbbddb",
+    "saved": "5356e43441_20251212151322.html",
+    "at": "2026-12-06T10:52:01"
+   },
+   {
+    "url": "https://www.pref.miyazaki.lg.jp/documents/105068/105068_20261109174625-1.pdf",
+    "status": 200,
+    "bytes": 41004,
+    "sha256": "c37286a47c5957eacc383020c800d083b0069e82717201a0c7b1e9acd3089e7e",
+    "saved": "5f3c17217d_105068_20261109174625-1.pdf",
+    "at": "2026-12-06T10:52:02"
+   }
+  ],
+  "sec": 0.9,
+  "src_updated": "2026-11-13",
+  "src_updated_where": "ページの更新日（細島・宮崎・油津で共通。PDFは月までしか書いていない）"
+ },
+ "miyazaki": {
+  "ok": true,
+  "rows": 4,
+  "from": "2026-03-20",
+  "to": "2026-05-23",
+  "ports": [
+   "宮崎港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.pref.miyazaki.lg.jp/kowan/kurashi/shakaikiban/m-port/cruise/20251212151322.html",
+    "status": 200,
+    "bytes": 27602,
+    "sha256": "96721d6ea62f6989f3425e4626a4eb570d46f780cd382535609e5ad4024e7710",
+    "saved": "5356e43441_20251212151322.html",
+    "at": "2026-12-06T10:52:02"
+   },
+   {
+    "url": "https://www.pref.miyazaki.lg.jp/documents/105068/105068_20261008200832-1.pdf",
+    "status": 200,
+    "bytes": 27842,
+    "sha256": "b1149b783f7d5d2e01b90a73b0df3cca538d8bd062f1955e39734b0f6e5b532a",
+    "saved": "b7edc251bd_105068_20261008200832-1.pdf",
+    "at": "2026-12-06T10:52:03"
+   }
+  ],
+  "sec": 1.5,
+  "src_updated": "2026-11-13",
+  "src_updated_where": "ページの更新日（細島・宮崎・油津で共通。PDFは月までしか書いていない）"
+ },
+ "beppu": {
+  "ok": true,
+  "rows": 5,
+  "from": "2026-12-19",
+  "to": "2027-02-28",
+  "ports": [
+   "別府港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.pref.oita.jp/site/beppu17003/2026cruising.html",
+    "status": 200,
+    "bytes": 27615,
+    "sha256": "1da8ae0e313d7ef4103bfce2445500fa67a79ec70218bd0deed563ac89da9814",
+    "saved": "9cd900da43_2026cruising.html",
+    "at": "2026-12-06T10:52:04"
+   }
+  ],
+  "sec": 0.7,
+  "src_updated": "2026-12-01",
+  "src_updated_where": "ページの更新日"
+ },
+ "tokushima": {
+  "ok": true,
+  "rows": 19,
+  "from": "2026-03-14",
+  "to": "2027-03-31",
+  "ports": [
+   "徳島小松島港"
+  ],
+  "fetch": [
+   {
+    "url": "https://www.pref.tokushima.lg.jp/ippannokata/kendozukuri/kowan/5034248/",
+    "status": 200,
+    "bytes": 58917,
+    "sha256": "c42f65ab812f61fbd30b6a4a24b604578bc71f9df12b6818820f59a332861806",
+    "saved": "01ad4ed7d9_index",
+    "at": "2026-12-06T10:52:05"
+   }
+  ],
+  "sec": 1.7,
+  "src_updated": "2026-09-02",
+  "src_updated_where": "表の「…更新」"
+ }
+}
