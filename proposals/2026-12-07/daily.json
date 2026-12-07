@@ -1,0 +1,166 @@
+{
+ "date": "2026-12-07",
+ "diffs": [],
+ "fetch_ng": {},
+ "zero_rows": [],
+ "page_err": [],
+ "import_rows": 275,
+ "gone": [],
+ "changed": [],
+ "added": 20,
+ "clash": [],
+ "no_ship_page": [
+  "ADORA FLORA CITY",
+  "AIDA stella",
+  "COSTA DELIZIOSA",
+  "NAUTICA",
+  "REGATTA",
+  "VASCO DA GAMA",
+  "コスタ・デリチョーザ",
+  "ノーティカ"
+ ],
+ "count_warn": [],
+ "count_first": [],
+ "upcoming": {
+  "yokohama": 10,
+  "tokyo": 16,
+  "shimizu": 8,
+  "osaka": 5,
+  "kobe": 45,
+  "sakaiminato": 1,
+  "niigata": 3,
+  "nagasaki": 44,
+  "hakata": 10,
+  "kagoshima": 5,
+  "hiroshima": 26,
+  "kochi": 30,
+  "sasebo": 7,
+  "matsuyama": 3,
+  "nacru": 761,
+  "hakodate": 3,
+  "beppu": 5,
+  "tokushima": 5
+ },
+ "cross_counts": {
+  "那覇港": {
+   "裏付けあり": 2,
+   "食い違いの可能性": 0,
+   "材料なし": 20
+  },
+  "東京港": {
+   "裏付けあり": 3,
+   "食い違いの可能性": 0,
+   "材料なし": 2
+  }
+ },
+ "cross_bad": [],
+ "cross_orphans": [],
+ "src_updated": {
+  "yokohama": {
+   "date": "2026-11-30",
+   "where": "ページの最終更新日"
+  },
+  "tokyo": {
+   "date": "",
+   "where": ""
+  },
+  "shimizu": {
+   "date": "2026-11-27",
+   "where": "PDF「…現在」"
+  },
+  "osaka": {
+   "date": "",
+   "where": ""
+  },
+  "kobe": {
+   "date": "2026-11-10",
+   "where": "ページの「更新内容」の最新"
+  },
+  "kanazawa": {
+   "date": "",
+   "where": ""
+  },
+  "sakaiminato": {
+   "date": "2026-12-01",
+   "where": "PDFの更新日"
+  },
+  "niigata": {
+   "date": "2026-10-27",
+   "where": "PDF「…現在」"
+  },
+  "nagasaki": {
+   "date": "2026-12-03",
+   "where": "PDFの更新日"
+  },
+  "hakata": {
+   "date": "2026-12-01",
+   "where": "PDF「…現在」"
+  },
+  "kagoshima": {
+   "date": "2026-11-06",
+   "where": "PDF「…現在」"
+  },
+  "hiroshima": {
+   "date": "2026-11-25",
+   "where": "PDFの2行目の日付"
+  },
+  "kochi": {
+   "date": "2026-12-01",
+   "where": "ページ「…時点」"
+  },
+  "sasebo": {
+   "date": "2026-11-25",
+   "where": "PDF「…更新」"
+  },
+  "matsuyama": {
+   "date": "2026-11-01",
+   "where": "表の「…現在」"
+  },
+  "hososhima": {
+   "date": "2026-11-13",
+   "where": "ページの更新日（細島・宮崎・油津で共通。PDFは月までしか書いていない）"
+  },
+  "nacru": {
+   "date": "",
+   "where": ""
+  },
+  "hakodate": {
+   "date": "2026-11-11",
+   "where": "ページの更新日"
+  },
+  "aomori": {
+   "date": "2026-11-16",
+   "where": "PDF「…時点」"
+  },
+  "akita": {
+   "date": "2026-10-20",
+   "where": "ページの更新日"
+  },
+  "sakata": {
+   "date": "2026-11-05",
+   "where": "ページの更新日"
+  },
+  "miyako": {
+   "date": "2026-10-27",
+   "where": "ページの更新日"
+  },
+  "aburatsu": {
+   "date": "2026-11-13",
+   "where": "ページの更新日（細島・宮崎・油津で共通。PDFは月までしか書いていない）"
+  },
+  "miyazaki": {
+   "date": "2026-11-13",
+   "where": "ページの更新日（細島・宮崎・油津で共通。PDFは月までしか書いていない）"
+  },
+  "beppu": {
+   "date": "2026-12-01",
+   "where": "ページの更新日"
+  },
+  "tokushima": {
+   "date": "2026-09-02",
+   "where": "表の「…更新」"
+  }
+ },
+ "check_err": [],
+ "notify": 0
+}
