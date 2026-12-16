@@ -1,5 +1,5 @@
 {
- "imported": "2026-12-16 00:03",
+ "imported": "2026-12-16 18:18",
  "months": [],
  "rows": [
   {
@@ -13,7 +13,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2026-12-14",
@@ -169,7 +169,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2026-12-16",
@@ -182,7 +182,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2026-12-16",
@@ -247,7 +247,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2026-12-17",
@@ -559,7 +559,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2026-12-23",
@@ -585,7 +585,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2026-12-23",
@@ -598,7 +598,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2026-12-24",
@@ -689,7 +689,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2026-12-25",
@@ -702,7 +702,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2026-12-25",
@@ -741,7 +741,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2026-12-26",
@@ -767,7 +767,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2026-12-26",
@@ -780,7 +780,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2026-12-26",
@@ -1048,12 +1048,12 @@
    "port": "横浜港",
    "ship": "三井オーシャンフジ",
    "in": "07:30",
-   "out": "17:00",
+   "out": "16:00",
    "berth": "新港",
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-01-03",
@@ -1066,7 +1066,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-01-03",
@@ -1079,7 +1079,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-01-03",
@@ -1112,13 +1112,13 @@
    "end": "2027-01-05",
    "port": "横浜港",
    "ship": "飛鳥Ⅲ",
-   "in": "11:00",
+   "in": "10:30",
    "out": "17:00",
    "berth": "大さん橋",
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-01-04",
@@ -1170,7 +1170,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-01-05",
@@ -1287,7 +1287,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-01-08",
@@ -1313,7 +1313,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-01-08",
@@ -1365,7 +1365,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-01-09",
@@ -1404,7 +1404,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-01-10",
@@ -1417,7 +1417,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-01-11",
@@ -1443,7 +1443,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-01-11",
@@ -1456,7 +1456,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-01-11",
@@ -1573,7 +1573,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-01-14",
@@ -1586,7 +1586,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-01-14",
@@ -1638,7 +1638,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-01-16",
@@ -1976,7 +1976,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-02-02",
@@ -2132,7 +2132,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-02-08",
@@ -2184,7 +2184,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-02-09",
@@ -2223,7 +2223,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-02-11",
@@ -2301,7 +2301,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-02-13",
@@ -2353,7 +2353,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-02-15",
@@ -2366,7 +2366,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-02-15",
@@ -2392,7 +2392,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-02-16",
@@ -2431,7 +2431,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-02-18",
@@ -2444,7 +2444,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-02-18",
@@ -2548,7 +2548,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-02-22",
@@ -2717,7 +2717,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-02-26",
@@ -2899,7 +2899,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-01",
@@ -2912,7 +2912,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-01",
@@ -3016,7 +3016,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-03",
@@ -3094,7 +3094,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-05",
@@ -3341,7 +3341,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-09",
@@ -3354,7 +3354,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-09",
@@ -3458,7 +3458,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-10",
@@ -3484,7 +3484,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-10",
@@ -3549,7 +3549,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-11",
@@ -3614,7 +3614,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-12",
@@ -3705,7 +3705,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-13",
@@ -3731,7 +3731,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-13",
@@ -3744,7 +3744,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-13",
@@ -3809,7 +3809,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-14",
@@ -3848,7 +3848,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-15",
@@ -3861,7 +3861,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-15",
@@ -3926,7 +3926,7 @@
    "source_title": "横浜市「横浜港 客船入港予定」",
    "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-16",
@@ -3939,7 +3939,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-16",
@@ -4082,7 +4082,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-18",
@@ -4095,7 +4095,7 @@
    "source_title": "神戸観光局「客船入港予定」",
    "source_url": "https://www.kobe-meriken.or.jp/terminal/eta/",
    "checked": "2026-12-16",
-   "src_updated": "2026-12-14"
+   "src_updated": "2026-12-16"
   },
   {
    "date": "2027-03-18",

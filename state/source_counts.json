@@ -5,7 +5,7 @@
   "upcoming": 0
  },
  "akita": {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "rows": 23,
   "upcoming": 0
  },
@@ -126,7 +126,7 @@
  },
  "yokohama": {
   "date": "2026-12-16",
-  "rows": 231,
-  "upcoming": 43
+  "rows": 230,
+  "upcoming": 42
  }
 }

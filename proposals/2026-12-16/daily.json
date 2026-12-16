@@ -103,7 +103,7 @@
    "ship": "三井オーシャンフジ",
    "official": [
     "07:30",
-    "17:00"
+    "16:00"
    ],
    "site": null,
    "src": "yokohama",
@@ -116,7 +116,7 @@
    "port": "横浜港",
    "ship": "飛鳥Ⅲ",
    "official": [
-    "11:00",
+    "10:30",
     "17:00"
    ],
    "site": null,
@@ -208,9 +208,7 @@
    "note": ""
   }
  ],
- "fetch_ng": {
-  "akita": "RuntimeError('秋田: 寄港予定の記事ページが見つかりません: https://www.pref.akita.lg.jp/pages/genre/95116')"
- },
+ "fetch_ng": {},
  "zero_rows": [],
  "page_err": [],
  "import_rows": 319,
@@ -356,16 +354,10 @@
   "コスタ・デリチョーザ",
   "ノーティカ"
  ],
- "count_warn": [
-  {
-   "src": "akita",
-   "kind": "parse_ng",
-   "msg": "ページは取得できたが読み取りに失敗（表・ページの形が変わった可能性）：RuntimeError('秋田: 寄港予定の記事ページが見つかりません: https://www.pref.akita.lg.jp/pages/genre/95116')（前に取得できたとき 2026-12-14：全23行・これから0行）"
-  }
- ],
+ "count_warn": [],
  "count_first": [],
  "upcoming": {
-  "yokohama": 43,
+  "yokohama": 42,
   "tokyo": 14,
   "shimizu": 8,
   "osaka": 5,
@@ -399,7 +391,7 @@
  "cross_orphans": [],
  "src_updated": {
   "yokohama": {
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "where": "ページの最終更新日"
   },
   "tokyo": {
@@ -415,7 +407,7 @@
    "where": ""
   },
   "kobe": {
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "where": "ページの「更新内容」の最新"
   },
   "kanazawa": {
@@ -475,8 +467,8 @@
    "where": "PDF「…時点」"
   },
   "akita": {
-   "date": "",
-   "where": ""
+   "date": "2026-10-20",
+   "where": "ページの更新日"
   },
   "sakata": {
    "date": "2026-11-05",
@@ -504,5 +496,5 @@
   }
  },
  "check_err": [],
- "notify": 22
+ "notify": 20
 }
