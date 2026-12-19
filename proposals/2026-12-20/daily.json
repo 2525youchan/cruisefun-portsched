@@ -1,0 +1,643 @@
+{
+ "date": "2026-12-20",
+ "diffs": [
+  {
+   "kind": "site_only",
+   "date": "2026-12-21",
+   "end": "2026-12-21",
+   "port": "博多港",
+   "ship": "飛鳥Ⅱ",
+   "official": null,
+   "site": [
+    "08:30",
+    "17:00",
+    "2026-12-21"
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "kind": "site_only",
+   "date": "2026-12-21",
+   "end": "2026-12-21",
+   "port": "宮古島・平良港",
+   "ship": "MSCベリッシマ",
+   "official": null,
+   "site": [
+    "08:00",
+    "18:00",
+    "2026-12-21"
+   ],
+   "src": "",
+   "note": "公式では同じ日に 那覇港 14:00–19:00"
+  },
+  {
+   "kind": "add",
+   "date": "2026-12-21",
+   "end": "2026-12-22",
+   "port": "那覇港",
+   "ship": "MSCベリッシマ",
+   "official": [
+    "14:00",
+    "19:00"
+   ],
+   "site": null,
+   "src": "nacru",
+   "note": ""
+  },
+  {
+   "kind": "add",
+   "date": "2026-12-22",
+   "end": "2026-12-22",
+   "port": "博多港",
+   "ship": "アドラ・マジック・シティ",
+   "official": [
+    "08:00",
+    "18:00"
+   ],
+   "site": null,
+   "src": "hakata",
+   "note": ""
+  },
+  {
+   "kind": "site_only",
+   "date": "2026-12-22",
+   "end": "2026-12-22",
+   "port": "那覇港",
+   "ship": "MSCベリッシマ",
+   "official": null,
+   "site": [
+    "07:00",
+    "19:00",
+    "2026-12-22"
+   ],
+   "src": "",
+   "note": ""
+  },
+  {
+   "kind": "time",
+   "date": "2026-12-23",
+   "end": "2026-12-23",
+   "port": "佐世保港",
+   "ship": "スター・ナビゲーター",
+   "official": [
+    "07:20",
+    "16:00"
+   ],
+   "site": [
+    "07:50",
+    "16:00",
+    "2026-12-23"
+   ],
+   "src": "sasebo",
+   "note": ""
+  },
+  {
+   "kind": "add",
+   "date": "2026-12-28",
+   "end": "2026-12-28",
+   "port": "博多港",
+   "ship": "ドリーム",
+   "official": [
+    "12:00",
+    "22:00"
+   ],
+   "site": null,
+   "src": "hakata",
+   "note": ""
+  },
+  {
+   "kind": "add",
+   "date": "2027-01-03",
+   "end": "2027-01-03",
+   "port": "横浜港",
+   "ship": "三井オーシャンフジ",
+   "official": [
+    "07:30",
+    "16:00"
+   ],
+   "site": null,
+   "src": "yokohama",
+   "note": ""
+  },
+  {
+   "kind": "add",
+   "date": "2027-01-04",
+   "end": "2027-01-05",
+   "port": "横浜港",
+   "ship": "飛鳥Ⅲ",
+   "official": [
+    "10:30",
+    "17:00"
+   ],
+   "site": null,
+   "src": "yokohama",
+   "note": ""
+  },
+  {
+   "kind": "add",
+   "date": "2027-01-08",
+   "end": "2027-01-08",
+   "port": "横浜港",
+   "ship": "三井オーシャンサクラ",
+   "official": [
+    "09:00",
+    "17:00"
+   ],
+   "site": null,
+   "src": "yokohama",
+   "note": ""
+  },
+  {
+   "kind": "add",
+   "date": "2027-01-10",
+   "end": "2027-01-11",
+   "port": "横浜港",
+   "ship": "スペクトラム・オブ・ザ・シーズ",
+   "official": [
+    "14:30",
+    "17:00"
+   ],
+   "site": null,
+   "src": "yokohama",
+   "note": ""
+  },
+  {
+   "kind": "add",
+   "date": "2027-01-10",
+   "end": "2027-01-10",
+   "port": "横浜港",
+   "ship": "三井オーシャンサクラ",
+   "official": [
+    "09:00",
+    "17:00"
+   ],
+   "site": null,
+   "src": "yokohama",
+   "note": ""
+  },
+  {
+   "kind": "time",
+   "date": "2027-01-11",
+   "end": "2027-01-11",
+   "port": "那覇港",
+   "ship": "アドラ・メディタラニア",
+   "official": [
+    "08:00",
+    "22:00"
+   ],
+   "site": [
+    "08:00",
+    "18:00",
+    "2027-01-11"
+   ],
+   "src": "nacru",
+   "note": ""
+  },
+  {
+   "kind": "site_only",
+   "date": "2027-01-12",
+   "end": "2027-01-12",
+   "port": "清水港",
+   "ship": "飛鳥Ⅱ",
+   "official": null,
+   "site": [
+    "08:00",
+    "17:00",
+    "2027-01-12"
+   ],
+   "src": "",
+   "note": "公式に「中止」とある。"
+  },
+  {
+   "kind": "add",
+   "date": "2027-01-14",
+   "end": "2027-01-14",
+   "port": "横浜港",
+   "ship": "三井オーシャンサクラ",
+   "official": [
+    "09:00",
+    "17:00"
+   ],
+   "site": null,
+   "src": "yokohama",
+   "note": ""
+  },
+  {
+   "kind": "add",
+   "date": "2027-01-16",
+   "end": "2027-01-16",
+   "port": "横浜港",
+   "ship": "三井オーシャンサクラ",
+   "official": [
+    "09:00",
+    "17:00"
+   ],
+   "site": null,
+   "src": "yokohama",
+   "note": ""
+  }
+ ],
+ "fetch_ng": {
+  "akita": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='www.pref.akita.lg.jp', port=443): Max retries exceeded with url: /pages/genre/95116 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)')))\"))"
+ },
+ "zero_rows": [],
+ "page_err": [],
+ "import_rows": 317,
+ "gone": [
+  {
+   "date": "2026-12-21",
+   "end": "2026-12-21",
+   "port": "博多港",
+   "ship": "飛鳥Ⅱ",
+   "in": "08:30",
+   "out": "17:00",
+   "berth": "中央5岸",
+   "source_title": "福岡市「博多港クルーズ船寄港予定」",
+   "source_url": "https://www.city.fukuoka.lg.jp/kowan/k-kikaku/hakata-port/cruise1.html",
+   "checked": "2026-12-05",
+   "src_updated": "2026-12-01"
+  },
+  {
+   "date": "2026-12-21",
+   "end": "2026-12-21",
+   "port": "宮古島・平良港",
+   "ship": "MSCベリッシマ",
+   "in": "08:00",
+   "out": "18:00",
+   "berth": "平良岸壁",
+   "source_title": "宮古島市「クルーズ船寄港予定」",
+   "source_url": "https://www.city.miyakojima.lg.jp/soshiki/shityo/kensetsu/kouwan/oshirase/2024-0222-0902-121.html",
+   "checked": "2026-12-05",
+   "src_updated": ""
+  },
+  {
+   "date": "2026-12-22",
+   "end": "2026-12-22",
+   "port": "那覇港",
+   "ship": "MSCベリッシマ",
+   "in": "07:00",
+   "out": "19:00",
+   "berth": "第2CB",
+   "source_title": "那覇港管理組合「クルーズ船寄港予定」",
+   "source_url": "https://nahaport.jp/users/kyakusen/",
+   "checked": "2026-12-05",
+   "src_updated": ""
+  },
+  {
+   "date": "2027-01-12",
+   "end": "2027-01-12",
+   "port": "清水港",
+   "ship": "飛鳥Ⅱ",
+   "in": "08:00",
+   "out": "17:00",
+   "berth": "",
+   "source_title": "清水港客船誘致委員会「客船寄港予定」",
+   "source_url": "https://www.shimizu-port.jp/",
+   "checked": "2026-12-05",
+   "src_updated": "2026-11-27"
+  },
+  {
+   "date": "2027-02-11",
+   "end": "2027-02-11",
+   "port": "那覇港",
+   "ship": "REGATTA",
+   "in": "08:30",
+   "out": "19:00",
+   "berth": "泊8号",
+   "source_title": "那覇港管理組合「クルーズ船寄港予定」",
+   "source_url": "https://nahaport.jp/users/kyakusen/",
+   "checked": "2026-12-05",
+   "src_updated": ""
+  },
+  {
+   "date": "2027-03-03",
+   "end": "2027-03-03",
+   "port": "那覇港",
+   "ship": "スター・ボイジャー",
+   "in": "07:00",
+   "out": "18:00",
+   "berth": "第2CB",
+   "source_title": "那覇港管理組合「クルーズ船寄港予定」",
+   "source_url": "https://nahaport.jp/users/kyakusen/",
+   "checked": "2026-12-05",
+   "src_updated": ""
+  }
+ ],
+ "changed": [
+  [
+   {
+    "date": "2026-12-23",
+    "end": "2026-12-23",
+    "port": "佐世保港",
+    "ship": "スター・ナビゲーター",
+    "in": "07:50",
+    "out": "16:00",
+    "berth": "三浦",
+    "source_title": "長崎県観光連盟「佐世保港 クルーズ客船寄港予定」",
+    "source_url": "https://www.nagasaki-tabinet.com/houjin/report/cruise-achievement/",
+    "checked": "2026-12-05",
+    "src_updated": "2026-11-25"
+   },
+   {
+    "date": "2026-12-23",
+    "end": "2026-12-23",
+    "port": "佐世保港",
+    "ship": "スター・ナビゲーター",
+    "in": "07:20",
+    "out": "16:00",
+    "berth": "三浦",
+    "source_title": "長崎県観光連盟「佐世保港 クルーズ客船寄港予定」",
+    "source_url": "https://www.nagasaki-tabinet.com/houjin/report/cruise-achievement/",
+    "checked": "2026-12-20",
+    "src_updated": "2026-12-09"
+   }
+  ],
+  [
+   {
+    "date": "2027-01-11",
+    "end": "2027-01-11",
+    "port": "那覇港",
+    "ship": "アドラ・メディタラニア",
+    "in": "08:00",
+    "out": "18:00",
+    "berth": "泊8号",
+    "source_title": "那覇港管理組合「クルーズ船寄港予定」",
+    "source_url": "https://nahaport.jp/users/kyakusen/",
+    "checked": "2026-12-05",
+    "src_updated": ""
+   },
+   {
+    "date": "2027-01-11",
+    "end": "2027-01-11",
+    "port": "那覇港",
+    "ship": "アドラ・メディタラニア",
+    "in": "08:00",
+    "out": "22:00",
+    "berth": "泊8号",
+    "source_title": "那覇港管理組合「クルーズ船寄港予定」",
+    "source_url": "https://nahaport.jp/users/kyakusen/",
+    "checked": "2026-12-20",
+    "src_updated": ""
+   }
+  ],
+  [
+   {
+    "date": "2027-02-28",
+    "end": "2027-02-28",
+    "port": "宮古島・平良港",
+    "ship": "NAUTICA",
+    "in": "07:00",
+    "out": "17:00",
+    "berth": "平良岸壁",
+    "source_title": "宮古島市「クルーズ船寄港予定」",
+    "source_url": "https://www.city.miyakojima.lg.jp/soshiki/shityo/kensetsu/kouwan/oshirase/2024-0222-0902-121.html",
+    "checked": "2026-12-05",
+    "src_updated": ""
+   },
+   {
+    "date": "2027-02-28",
+    "end": "2027-02-28",
+    "port": "宮古島・平良港",
+    "ship": "NAUTICA",
+    "in": "09:00",
+    "out": "19:00",
+    "berth": "平良岸壁",
+    "source_title": "宮古島市「クルーズ船寄港予定」",
+    "source_url": "https://www.city.miyakojima.lg.jp/soshiki/shityo/kensetsu/kouwan/oshirase/2024-0222-0902-121.html",
+    "checked": "2026-12-20",
+    "src_updated": ""
+   }
+  ],
+  [
+   {
+    "date": "2027-03-01",
+    "end": "2027-03-01",
+    "port": "那覇港",
+    "ship": "NAUTICA",
+    "in": "08:30",
+    "out": "18:30",
+    "berth": "泊8号",
+    "source_title": "那覇港管理組合「クルーズ船寄港予定」",
+    "source_url": "https://nahaport.jp/users/kyakusen/",
+    "checked": "2026-12-05",
+    "src_updated": ""
+   },
+   {
+    "date": "2027-03-01",
+    "end": "2027-03-01",
+    "port": "那覇港",
+    "ship": "NAUTICA",
+    "in": "07:00",
+    "out": "19:00",
+    "berth": "泊8号",
+    "source_title": "那覇港管理組合「クルーズ船寄港予定」",
+    "source_url": "https://nahaport.jp/users/kyakusen/",
+    "checked": "2026-12-20",
+    "src_updated": ""
+   }
+  ],
+  [
+   {
+    "date": "2027-03-05",
+    "end": "2027-03-05",
+    "port": "長崎港",
+    "ship": "ノーティカ",
+    "in": "07:00",
+    "out": "17:00",
+    "berth": "松が枝",
+    "source_title": "長崎県「長崎港クルーズ客船寄港実績および予定」",
+    "source_url": "https://nagasaki-port.jp/cruiseschedule.html",
+    "checked": "2026-12-05",
+    "src_updated": "2026-12-03"
+   },
+   {
+    "date": "2027-03-05",
+    "end": "2027-03-05",
+    "port": "長崎港",
+    "ship": "ノーティカ",
+    "in": "07:00",
+    "out": "19:00",
+    "berth": "松が枝",
+    "source_title": "長崎県「長崎港クルーズ客船寄港実績および予定」",
+    "source_url": "https://nagasaki-port.jp/cruiseschedule.html",
+    "checked": "2026-12-20",
+    "src_updated": "2026-12-17"
+   }
+  ]
+ ],
+ "added": 123,
+ "clash": [
+  {
+   "date": "2026-12-21",
+   "ship": "MSCベリッシマ",
+   "calls": [
+    "宮古島・平良港 12-21 08:00〜12-21 18:00",
+    "那覇港 12-21 14:00〜12-22 19:00"
+   ]
+  }
+ ],
+ "no_ship_page": [
+  "ADORA FLORA CITY",
+  "AIDA STELLA",
+  "AIDA stella",
+  "AIDAstella",
+  "COSTA DELIZIOSA",
+  "LE JACQUES CARTIER",
+  "LE SOLEAL",
+  "NAUTICA",
+  "REGATTA",
+  "VASCO DA GAMA",
+  "コスタ・デリチョーザ",
+  "ノーティカ"
+ ],
+ "count_warn": [
+  {
+   "src": "akita",
+   "kind": "fetch_ng",
+   "msg": "取得に失敗：SSLError(MaxRetryError(\"HTTPSConnectionPool(host='www.pref.akita.lg.jp', port=443): Max retries exceeded with url: /page（前に取得できたとき 2026-12-17：全23行・これから0行）"
+  }
+ ],
+ "count_first": [],
+ "upcoming": {
+  "yokohama": 39,
+  "tokyo": 13,
+  "shimizu": 7,
+  "osaka": 4,
+  "kobe": 38,
+  "niigata": 3,
+  "nagasaki": 43,
+  "hakata": 5,
+  "kagoshima": 7,
+  "hiroshima": 24,
+  "kochi": 28,
+  "sasebo": 4,
+  "matsuyama": 2,
+  "nacru": 743,
+  "hakodate": 3,
+  "beppu": 4,
+  "tokushima": 4
+ },
+ "cross_counts": {
+  "那覇港": {
+   "裏付けあり": 1,
+   "食い違いの可能性": 0,
+   "材料なし": 18
+  },
+  "東京港": {
+   "裏付けあり": 2,
+   "食い違いの可能性": 0,
+   "材料なし": 2
+  }
+ },
+ "cross_bad": [],
+ "cross_orphans": [],
+ "src_updated": {
+  "yokohama": {
+   "date": "2026-12-18",
+   "where": "ページの最終更新日"
+  },
+  "tokyo": {
+   "date": "",
+   "where": ""
+  },
+  "shimizu": {
+   "date": "2026-12-16",
+   "where": "PDF「…現在」"
+  },
+  "osaka": {
+   "date": "",
+   "where": ""
+  },
+  "kobe": {
+   "date": "2026-12-16",
+   "where": "ページの「更新内容」の最新"
+  },
+  "kanazawa": {
+   "date": "",
+   "where": ""
+  },
+  "sakaiminato": {
+   "date": "2026-12-01",
+   "where": "PDFの更新日"
+  },
+  "niigata": {
+   "date": "2026-10-27",
+   "where": "PDF「…現在」"
+  },
+  "nagasaki": {
+   "date": "2026-12-17",
+   "where": "PDFの更新日"
+  },
+  "hakata": {
+   "date": "2026-12-17",
+   "where": "PDF「…現在」"
+  },
+  "kagoshima": {
+   "date": "2026-12-07",
+   "where": "PDF「…現在」"
+  },
+  "hiroshima": {
+   "date": "2026-11-25",
+   "where": "PDFの2行目の日付"
+  },
+  "kochi": {
+   "date": "2026-12-01",
+   "where": "ページ「…時点」"
+  },
+  "sasebo": {
+   "date": "2026-12-09",
+   "where": "PDF「…更新」"
+  },
+  "matsuyama": {
+   "date": "2026-11-01",
+   "where": "表の「…現在」"
+  },
+  "hososhima": {
+   "date": "2026-11-13",
+   "where": "ページの更新日（細島・宮崎・油津で共通。PDFは月までしか書いていない）"
+  },
+  "nacru": {
+   "date": "",
+   "where": ""
+  },
+  "hakodate": {
+   "date": "2026-11-11",
+   "where": "ページの更新日"
+  },
+  "aomori": {
+   "date": "2026-11-16",
+   "where": "PDF「…時点」"
+  },
+  "akita": {
+   "date": "",
+   "where": ""
+  },
+  "sakata": {
+   "date": "2026-11-05",
+   "where": "ページの更新日"
+  },
+  "miyako": {
+   "date": "2026-10-27",
+   "where": "ページの更新日"
+  },
+  "aburatsu": {
+   "date": "2026-11-13",
+   "where": "ページの更新日（細島・宮崎・油津で共通。PDFは月までしか書いていない）"
+  },
+  "miyazaki": {
+   "date": "2026-11-13",
+   "where": "ページの更新日（細島・宮崎・油津で共通。PDFは月までしか書いていない）"
+  },
+  "beppu": {
+   "date": "2026-12-01",
+   "where": "ページの更新日"
+  },
+  "tokushima": {
+   "date": "2026-09-02",
+   "where": "表の「…更新」"
+  }
+ },
+ "check_err": [],
+ "notify": 30
+}
