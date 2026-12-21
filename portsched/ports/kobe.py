@@ -32,8 +32,12 @@ def fetch(ctx):
     cancels = []
     for s in soup.find_all(string=re.compile(r'キャンセル|中止|取りやめ|抜港')):
         t = common.z2h(s.strip())
-        for mm in re.finditer(r'(\d{1,2})/(\d{1,2})\s*「([^」]+)」[^。、]*?(?:キャンセル|中止|取りやめ|抜港)[^。]*', t):
-            cancels.append((int(mm.group(1)), int(mm.group(2)), _norm(mm.group(3)), mm.group(0).strip()))
+        # 「12/23・25・26「船名」の…」のように、日付がまとめて書かれることがある（2026-12-16 のお知らせ）
+        for mm in re.finditer(r'(\d{1,2}/\d{1,2}(?:\s*[・･、,]\s*(?:\d{1,2}/)?\d{1,2})*)\s*「([^」]+)」[^。、]*?(?:キャンセル|中止|取りやめ|抜港)[^。]*', t):
+            mon = 0
+            for dm in re.finditer(r'(?:(\d{1,2})/)?(\d{1,2})', mm.group(1)):
+                mon = int(dm.group(1)) if dm.group(1) else mon
+                cancels.append((mon, int(dm.group(2)), _norm(mm.group(2)), mm.group(0).strip()))
     rows = []
     first_mon = None
     for t in soup.find_all('table'):
