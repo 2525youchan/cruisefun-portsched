@@ -115,7 +115,8 @@ def site_rows(slug, port_name, ship_by_slug, today):
 
 def match_rule(rule, r):
     for k in ('date', 'port', 'ship'):
-        if rule.get(k) and C.norm(rule[k]) != C.norm(r.get(k, '')):
+        f = (lambda s: C.norm(C.ship_name(s))) if k == 'ship' else C.norm  # 船名は表記ゆれの表でそろえてから比べる
+        if rule.get(k) and f(rule[k]) != f(r.get(k, '')):
             return False
     return True
 
