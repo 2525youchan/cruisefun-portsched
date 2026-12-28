@@ -8,7 +8,7 @@ from bs4 import BeautifulSoup
 import common
 
 PORT = '酒田港'
-URL = 'https://www.city.sakata.lg.jp/sangyo/kotsu/kouwan/shoko0320191023.html'
+URL = 'https://www.city.sakata.lg.jp/sangyo/kotsu/kouwan/shoko20261225.html'
 CANCEL = re.compile(r'寄港中止|中止|キャンセル|抜港|取り?止め')
 
 

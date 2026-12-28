@@ -32,7 +32,7 @@ SOURCES = {
     'hakodate': ('函館市「クルーズ客船入港予定」', 'https://www.city.hakodate.hokkaido.jp/docs/2026030900040/'),
     'aomori': ('青森県「クルーズ船寄港予定」', 'https://www.pref.aomori.lg.jp/soshiki/kendo/kowan/2023-aomori-cruise.html'),
     'akita': ('秋田県「クルーズ船寄港予定」', 'https://www.pref.akita.lg.jp/pages/genre/95116'),
-    'sakata': ('酒田市「クルーズ船寄港予定」', 'https://www.city.sakata.lg.jp/sangyo/kotsu/kouwan/shoko0320191023.html'),
+    'sakata': ('酒田市「クルーズ船寄港予定」', 'https://www.city.sakata.lg.jp/sangyo/kotsu/kouwan/shoko20261225.html'),
     'miyako': ('宮古市「クルーズ船寄港予定」', 'https://www.city.miyako.iwate.jp/gyosei/soshiki/kanko/1_1/'),
 }
 # NACRU（3港共同）は港ごとの案内ページ
