@@ -1,0 +1,200 @@
+{
+ "date": "2026-12-28",
+ "diffs": [],
+ "fetch_ng": {},
+ "zero_rows": [
+  "sakata"
+ ],
+ "page_err": [],
+ "import_rows": 357,
+ "gone": [
+  {
+   "date": "2027-02-11",
+   "end": "2027-02-11",
+   "port": "那覇港",
+   "ship": "レガッタ",
+   "in": "08:30",
+   "out": "19:00",
+   "berth": "泊8号",
+   "source_title": "那覇港管理組合「クルーズ船寄港予定」",
+   "source_url": "https://nahaport.jp/users/kyakusen/",
+   "checked": "2026-12-05",
+   "src_updated": ""
+  }
+ ],
+ "changed": [],
+ "added": 17,
+ "clash": [
+  {
+   "date": "2027-03-05",
+   "ship": "ノルウェージャン・ジェイド",
+   "calls": [
+    "東京港 03-05 07:00〜03-05 16:00",
+    "横浜港 03-05 06:30〜03-05 16:00"
+   ]
+  }
+ ],
+ "no_ship_page": [
+  "アイーダ・ステラ",
+  "アドラ・フローラシティ",
+  "コスタ・デリチョーザ",
+  "シルバー・ミューズ",
+  "ノーティカ",
+  "バスコ・ダ・ガマ",
+  "ボレアリス",
+  "ル・ジャック・カルティエ",
+  "ル・ソレアル",
+  "レガッタ"
+ ],
+ "count_warn": [
+  {
+   "src": "sakata",
+   "kind": "zero",
+   "msg": "ページは取得できたが0行（表・ページの形が変わった可能性）（前に取得できたとき 2026-12-25：全25行・これから0行）"
+  }
+ ],
+ "count_first": [],
+ "upcoming": {
+  "yokohama": 36,
+  "tokyo": 117,
+  "shimizu": 6,
+  "osaka": 4,
+  "kobe": 32,
+  "niigata": 3,
+  "nagasaki": 42,
+  "hakata": 7,
+  "kagoshima": 6,
+  "hiroshima": 22,
+  "kochi": 27,
+  "matsuyama": 2,
+  "hososhima": 4,
+  "nacru": 744,
+  "hakodate": 3,
+  "aburatsu": 19,
+  "miyazaki": 1,
+  "beppu": 3,
+  "tokushima": 4
+ },
+ "cross_counts": {
+  "那覇港": {
+   "裏付けあり": 1,
+   "食い違いの可能性": 0,
+   "材料なし": 20
+  },
+  "東京港": {
+   "裏付けあり": 2,
+   "食い違いの可能性": 0,
+   "材料なし": 1
+  }
+ },
+ "cross_bad": [],
+ "cross_orphans": [],
+ "src_updated": {
+  "yokohama": {
+   "date": "2026-12-18",
+   "where": "ページの最終更新日"
+  },
+  "tokyo": {
+   "date": "",
+   "where": ""
+  },
+  "shimizu": {
+   "date": "2026-12-16",
+   "where": "PDF「…現在」"
+  },
+  "osaka": {
+   "date": "",
+   "where": ""
+  },
+  "kobe": {
+   "date": "2026-12-16",
+   "where": "ページの「更新内容」の最新"
+  },
+  "kanazawa": {
+   "date": "",
+   "where": ""
+  },
+  "sakaiminato": {
+   "date": "2026-12-01",
+   "where": "PDFの更新日"
+  },
+  "niigata": {
+   "date": "2026-10-27",
+   "where": "PDF「…現在」"
+  },
+  "nagasaki": {
+   "date": "2026-12-17",
+   "where": "PDFの更新日"
+  },
+  "hakata": {
+   "date": "2026-12-24",
+   "where": "PDF「…現在」"
+  },
+  "kagoshima": {
+   "date": "2026-12-07",
+   "where": "PDF「…現在」"
+  },
+  "hiroshima": {
+   "date": "2026-12-21",
+   "where": "PDFの2行目の日付"
+  },
+  "kochi": {
+   "date": "2026-12-21",
+   "where": "ページ「…時点」"
+  },
+  "sasebo": {
+   "date": "2026-12-09",
+   "where": "PDF「…更新」"
+  },
+  "matsuyama": {
+   "date": "2026-11-01",
+   "where": "表の「…現在」"
+  },
+  "hososhima": {
+   "date": "2026-12-21",
+   "where": "ページの更新日（細島・宮崎・油津で共通。PDFは月までしか書いていない）"
+  },
+  "nacru": {
+   "date": "",
+   "where": ""
+  },
+  "hakodate": {
+   "date": "2026-11-11",
+   "where": "ページの更新日"
+  },
+  "aomori": {
+   "date": "2026-11-16",
+   "where": "PDF「…時点」"
+  },
+  "akita": {
+   "date": "2026-10-20",
+   "where": "ページの更新日"
+  },
+  "sakata": {
+   "date": "",
+   "where": ""
+  },
+  "miyako": {
+   "date": "2026-10-27",
+   "where": "ページの更新日"
+  },
+  "aburatsu": {
+   "date": "2026-12-21",
+   "where": "ページの更新日（細島・宮崎・油津で共通。PDFは月までしか書いていない）"
+  },
+  "miyazaki": {
+   "date": "2026-12-21",
+   "where": "ページの更新日（細島・宮崎・油津で共通。PDFは月までしか書いていない）"
+  },
+  "beppu": {
+   "date": "2026-12-01",
+   "where": "ページの更新日"
+  },
+  "tokushima": {
+   "date": "2026-12-24",
+   "where": "表の「…更新」"
+  }
+ },
+ "check_err": [],
+ "notify": 4
+}
