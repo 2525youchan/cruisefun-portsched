@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-30",
+ "diffs": [
+  {
+   "kind": "site_only",
+   "date": "2027-01-28",
+   "end": "2027-01-28",
+   "port": "那覇港",
+   "ship": "三井オーシャンサクラ",
+   "official": null,
+   "site": [
+    "10:00",
+    "18:00",
+    "2027-01-28"
+   ],
+   "src": "",
+   "note": ""
+  }
+ ],
+ "fetch_ng": {
+  "sakaiminato": "RuntimeError('クルーズスケジュール PDF のリンクが見つからない')"
+ },
+ "zero_rows": [],
+ "page_err": [],
+ "import_rows": 394,
+ "gone": [
+  {
+   "date": "2027-01-28",
+   "end": "2027-01-28",
+   "port": "那覇港",
+   "ship": "三井オーシャンサクラ",
+   "in": "10:00",
+   "out": "18:00",
+   "berth": "第2CB",
+   "source_title": "那覇港管理組合「クルーズ船寄港予定」",
+   "source_url": "https://nahaport.jp/users/kyakusen/",
+   "checked": "2026-12-27",
+   "src_updated": ""
+  },
+  {
+   "date": "2027-02-11",
+   "end": "2027-02-11",
+   "port": "那覇港",
+   "ship": "レガッタ",
+   "in": "08:30",
+   "out": "19:00",
+   "berth": "泊8号",
+   "source_title": "那覇港管理組合「クルーズ船寄港予定」",
+   "source_url": "https://nahaport.jp/users/kyakusen/",
+   "checked": "2026-12-05",
+   "src_updated": ""
+  },
+  {
+   "date": "2027-03-05",
+   "end": "2027-03-05",
+   "port": "横浜港",
+   "ship": "ノルウェージャン・ジェイド",
+   "in": "06:30",
+   "out": "16:00",
+   "berth": "大さん橋",
+   "source_title": "横浜市「横浜港 客船入港予定」",
+   "source_url": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/kyakusen/nyuko/",
+   "checked": "2026-12-27",
+   "src_updated": "2026-12-18"
+  }
+ ],
+ "changed": [],
+ "added": 61,
+ "clash": [
+  {
+   "date": "2027-03-05",
+   "ship": "ノルウェージャン・ジェイド",
+   "calls": [
+    "東京港 03-05 07:00〜03-05 16:00",
+    "横浜港 03-05 06:30〜03-05 16:00"
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "ship": "セレブリティ・ミレニアム",
+   "calls": [
+    "大阪港 03-18 08:00〜03-19 19:00",
+    "高知新港 03-18 08:00〜03-18 17:00"
+   ]
+  },
+  {
+   "date": "2027-03-20",
+   "ship": "シルバー・ムーン",
+   "calls": [
+    "大阪港 03-20 08:00〜03-21 23:00",
+    "東京港 03-20 08:00〜03-20 19:00"
+   ]
+  },
+  {
+   "date": "2027-03-25",
+   "ship": "シルバー・ムーン",
+   "calls": [
+    "大阪港 03-25 08:00〜03-26 19:00",
+    "広島港 03-25 07:00〜03-25 17:00"
+   ]
+  },
+  {
+   "date": "2027-03-31",
+   "ship": "三井オーシャンフジ",
+   "calls": [
+    "広島港 03-31 10:00〜03-31 18:00",
+    "徳島小松島港 03-31 08:00〜03-31 17:00"
+   ]
+  }
+ ],
+ "no_ship_page": [
+  "アイーダ・ステラ",
+  "アドラ・フローラシティ",
+  "コスタ・デリチョーザ",
+  "シルバー・ノバ",
+  "シルバー・ミューズ",
+  "セブンシーズ・エクスプローラ",
+  "ノーティカ",
+  "バスコ・ダ・ガマ",
+  "ボラリス",
+  "ボレアリス",
+  "ル・ジャック・カルティエ",
+  "ル・ソレアル",
+  "レガッタ"
+ ],
+ "count_warn": [
+  {
+   "src": "sakaiminato",
+   "kind": "parse_ng",
+   "msg": "ページは取得できたが読み取りに失敗（表・ページの形が変わった可能性）：RuntimeError('クルーズスケジュール PDF のリンクが見つからない')（前に取得できたとき 2026-12-28：全3行・これから0行）"
+  }
+ ],
+ "count_first": [],
+ "upcoming": {
+  "yokohama": 35,
+  "tokyo": 117,
+  "shimizu": 6,
+  "osaka": 96,
+  "kobe": 32,
+  "niigata": 3,
+  "nagasaki": 40,
+  "hakata": 6,
+  "kagoshima": 6,
+  "hiroshima": 22,
+  "kochi": 27,
+  "matsuyama": 2,
+  "hososhima": 4,
+  "nacru": 740,
+  "hakodate": 3,
+  "sakata": 17,
+  "aburatsu": 19,
+  "miyazaki": 1,
+  "beppu": 3,
+  "tokushima": 4
+ },
+ "cross_counts": {
+  "那覇港": {
+   "裏付けあり": 1,
+   "食い違いの可能性": 0,
+   "材料なし": 20
+  },
+  "東京港": {
+   "裏付けあり": 2,
+   "食い違いの可能性": 0,
+   "材料なし": 1
+  }
+ },
+ "cross_bad": [],
+ "cross_orphans": [],
+ "src_updated": {
+  "yokohama": {
+   "date": "2026-12-28",
+   "where": "ページの最終更新日"
+  },
+  "tokyo": {
+   "date": "",
+   "where": ""
+  },
+  "shimizu": {
+   "date": "2026-12-16",
+   "where": "PDF「…現在」"
+  },
+  "osaka": {
+   "date": "",
+   "where": ""
+  },
+  "kobe": {
+   "date": "2026-12-16",
+   "where": "ページの「更新内容」の最新"
+  },
+  "kanazawa": {
+   "date": "",
+   "where": ""
+  },
+  "sakaiminato": {
+   "date": "",
+   "where": ""
+  },
+  "niigata": {
+   "date": "2026-10-27",
+   "where": "PDF「…現在」"
+  },
+  "nagasaki": {
+   "date": "2026-12-17",
+   "where": "PDFの更新日"
+  },
+  "hakata": {
+   "date": "2026-12-24",
+   "where": "PDF「…現在」"
+  },
+  "kagoshima": {
+   "date": "2026-12-07",
+   "where": "PDF「…現在」"
+  },
+  "hiroshima": {
+   "date": "2026-12-21",
+   "where": "PDFの2行目の日付"
+  },
+  "kochi": {
+   "date": "2026-12-21",
+   "where": "ページ「…時点」"
+  },
+  "sasebo": {
+   "date": "2026-12-25",
+   "where": "PDF「…更新」"
+  },
+  "matsuyama": {
+   "date": "2026-11-01",
+   "where": "表の「…現在」"
+  },
+  "hososhima": {
+   "date": "2026-12-21",
+   "where": "ページの更新日（細島・宮崎・油津で共通。PDFは月までしか書いていない）"
+  },
+  "nacru": {
+   "date": "",
+   "where": ""
+  },
+  "hakodate": {
+   "date": "2026-11-11",
+   "where": "ページの更新日"
+  },
+  "aomori": {
+   "date": "2026-11-16",
+   "where": "PDF「…時点」"
+  },
+  "akita": {
+   "date": "2026-10-20",
+   "where": "ページの更新日"
+  },
+  "sakata": {
+   "date": "2026-12-25",
+   "where": "ページの更新日"
+  },
+  "miyako": {
+   "date": "2026-10-27",
+   "where": "ページの更新日"
+  },
+  "aburatsu": {
+   "date": "2026-12-21",
+   "where": "ページの更新日（細島・宮崎・油津で共通。PDFは月までしか書いていない）"
+  },
+  "miyazaki": {
+   "date": "2026-12-21",
+   "where": "ページの更新日（細島・宮崎・油津で共通。PDFは月までしか書いていない）"
+  },
+  "beppu": {
+   "date": "2026-12-01",
+   "where": "ページの更新日"
+  },
+  "tokushima": {
+   "date": "2026-12-24",
+   "where": "表の「…更新」"
+  }
+ },
+ "check_err": [],
+ "notify": 11
+}
