@@ -1,46 +1,46 @@
 {
  "aburatsu": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 30,
   "upcoming": 19
  },
  "akita": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 23,
   "upcoming": 0
  },
  "aomori": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 48,
   "upcoming": 0
  },
  "beppu": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 5,
   "upcoming": 3
  },
  "hakata": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 17,
   "upcoming": 6
  },
  "hakodate": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 73,
   "upcoming": 3
  },
  "hiroshima": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 111,
   "upcoming": 22
  },
  "hososhima": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 19,
   "upcoming": 4
  },
  "kagoshima": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 132,
   "upcoming": 6
  },
@@ -50,47 +50,47 @@
   "upcoming": 0
  },
  "kobe": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 47,
   "upcoming": 32
  },
  "kochi": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 27,
   "upcoming": 27
  },
  "matsuyama": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 42,
   "upcoming": 2
  },
  "miyako": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 25,
   "upcoming": 0
  },
  "miyazaki": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 5,
   "upcoming": 1
  },
  "nacru": {
-  "date": "2026-12-30",
-  "rows": 1042,
-  "upcoming": 740
+  "date": "2026-12-31",
+  "rows": 1041,
+  "upcoming": 736
  },
  "nagasaki": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 200,
   "upcoming": 40
  },
  "niigata": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 28,
   "upcoming": 3
  },
  "osaka": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 105,
   "upcoming": 96
  },
@@ -100,32 +100,32 @@
   "upcoming": 0
  },
  "sakata": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 17,
   "upcoming": 17
  },
  "sasebo": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 99,
   "upcoming": 0
  },
  "shimizu": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 96,
   "upcoming": 6
  },
  "tokushima": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 21,
   "upcoming": 4
  },
  "tokyo": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 491,
   "upcoming": 117
  },
  "yokohama": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": 227,
   "upcoming": 35
  }
